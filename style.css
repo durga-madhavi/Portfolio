@@ -111,3 +111,34 @@ footer{
     color: white;
     border: 1px solid #555;
 }
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+/* Mobile First */
+
+body {
+    font-size: 16px;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+}
+
+/* Desktop */
+
+@media (min-width: 1024px) {
+    body {
+        font-size: 20px;
+    }
+}
